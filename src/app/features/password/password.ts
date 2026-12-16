@@ -68,7 +68,7 @@ export class Password {
 
   resetPasswordForm: FormGroup = new FormGroup({
     email: new FormControl('', [Validators.required, Validators.email]),
-    newPassword: new FormControl('', [Validators.required, Validators.pattern(/^\w{6,}$/)]),
+    newPassword: new FormControl('', [Validators.required, Validators.pattern(/^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*#?&])[A-Za-z\d@$!%*#?&]{6,}$/)]),
   })
 
   submitNewPassword() {
@@ -82,7 +82,7 @@ export class Password {
       error: err => {
         this.isLoading = false
         console.log(err);
-        
+
         this.errorMsg = err.error.message
       }
     })

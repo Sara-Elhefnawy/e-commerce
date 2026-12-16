@@ -1,8 +1,8 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { LoginService } from './../../../core/services/loginService/login-service';
+import { LoginService } from '../../../core/services/loginService/login-service';
 import { CartService } from '../../../core/services/cart/cart-service';
-import { FlowbiteService } from './../../../core/services/FlowBite/flowbite-service';
+import { FlowbiteService } from '../../../core/services/FlowBite/flowbite-service';
 import { initFlowbite } from 'flowbite';
 import { WishListService } from '../../../core/services/wishlist/wish-list-service';
 import { TranslateModule } from '@ngx-translate/core';
@@ -34,11 +34,7 @@ export class Navbar {
   LogIn() {
     this._DecodeService.userDataLogIn.subscribe({
       next: res => {
-        if (res !== null) {
-          this.isLoggedIn = true
-        } else {
-          this.isLoggedIn = false
-        }
+        this.isLoggedIn = res !== null;
       }
     })
   }
@@ -73,7 +69,7 @@ export class Navbar {
     this.wishListNums()
     this.orderNums()
 
-    this._FlowbiteService.loadFlowbite((flowbite) => {
+    this._FlowbiteService.loadFlowbite(() => {
       initFlowbite()
     })
   }

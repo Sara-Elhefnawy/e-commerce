@@ -21,8 +21,8 @@ export class SignUp {
 
   registerForm = new FormGroup({
     name: new FormControl('', [Validators.required, Validators.minLength(2), Validators.maxLength(20)]),
-    password: new FormControl('', [Validators.required, Validators.pattern(/^\w{6,}$/)]),
-    rePassword: new FormControl('', [Validators.required, Validators.pattern(/^\w{6,}$/)]),
+    password: new FormControl('', [Validators.required, Validators.pattern(/^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*#?&])[A-Za-z\d@$!%*#?&]{6,}$/)]),
+    rePassword: new FormControl('', [Validators.required, Validators.pattern(/^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*#?&])[A-Za-z\d@$!%*#?&]{6,}$/)]),
     email: new FormControl('', [Validators.required, Validators.email]),
     phone: new FormControl('', [Validators.required, Validators.pattern(/^01[0125]\d{8}$/)])
   }, { validators: this.confirmPassword })
