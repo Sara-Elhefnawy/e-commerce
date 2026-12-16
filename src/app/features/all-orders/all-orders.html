@@ -1,8 +1,8 @@
-<div class="md:flex">
-    <ul class="flex-column space-y p-4 py-3 space-y-4 text-lg font-bold text-gray-500">
+<div class="mx-auto my-8 flex w-[94%] max-w-7xl flex-col gap-5 md:flex-row">
+    <ul class="flex shrink-0 flex-row gap-2 rounded-[1.5rem] border border-[#e7e4d8] bg-[#fffefa] p-3 text-sm font-bold text-gray-500 shadow-sm md:w-64 md:flex-col md:gap-3 md:p-4">
         <li>
             <a routerLink="userOrder" routerLinkActive="text-white bg-green-700 hover:bg-green-500"
-                class="inline-flex p-1 items-center rounded-lg hover:text-gray-900 bg-gray-50 hover:bg-gray-100 w-full"
+                class="inline-flex w-full items-center rounded-full bg-[#edf4df] p-3 text-[#315d3d] transition hover:bg-[#dce9c7]"
                 aria-current="page">
                 <svg class="w-4 h-4 mx-3 text-gray-500" routerLinkActive="text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
                     fill="currentColor" viewBox="0 0 20 20">
@@ -14,7 +14,7 @@
         </li>
         <li>
             <a routerLink="userData" routerLinkActive="text-white bg-green-700 hover:bg-green-500"
-                class="inline-flex p-1 items-center rounded-lg hover:text-gray-900 bg-gray-50 hover:bg-gray-100 w-full">
+                class="inline-flex w-full items-center rounded-full bg-[#f7f6f0] p-3 text-gray-600 transition hover:bg-[#edf4df] hover:text-[#315d3d]">
                 <svg class="w-4 h-4 mx-3 text-white-500" routerLinkActive="text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
                     fill="currentColor" viewBox="0 0 18 18">
                     <path
@@ -24,8 +24,8 @@
             </a>
         </li>
     </ul>
-    <div class="bg-grey-50 text-medium p-4 text-gray-500 rounded-lg w-full">
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+    <div class="text-medium min-w-0 w-full rounded-[1.5rem] border border-[#e7e4d8] bg-[#fffefa] p-4 text-gray-500 shadow-[0_16px_45px_-28px_rgba(18,59,50,0.35)] md:p-6">
+        <div class="relative overflow-x-auto">
             <router-outlet />
         </div>
     </div>

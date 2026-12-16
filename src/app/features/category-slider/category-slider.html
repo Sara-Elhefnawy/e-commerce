@@ -1,10 +1,14 @@
+<div class="rounded-2xl bg-[#f7f6f0] p-3 md:p-5">
 <owl-carousel-o [options]="customOptions">
 
     @for (slide of slideData(); track $index) {
     <ng-template carouselSlide [id]="slide._id">
-        <img [src]="slide.image" class="h-[160px]" [alt]="slide.name" [title]="slide.name">
-        <h2 class="text-center">{{slide.name}}</h2>
+        <div class="overflow-hidden rounded-2xl bg-white p-3 shadow-sm">
+            <img [src]="slide.image" class="h-[130px] w-full rounded-xl object-cover md:h-[160px]" [alt]="slide.name" [title]="slide.name">
+            <h2 class="pt-3 text-center font-bold text-[#183f34]">{{slide.name}}</h2>
+        </div>
     </ng-template>
     }
 
 </owl-carousel-o>
+</div>

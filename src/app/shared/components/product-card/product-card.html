@@ -1,38 +1,38 @@
-<div class="w-full max-w-sm bg-white border overflow-hidden border-gray-200 rounded-lg shadow-sm">
-    <div class="card px-3 py-2.5 md:p-4 overflow-hidden cursor-pointer"
+<div class="group w-full max-w-sm overflow-hidden rounded-[1.5rem] border border-[#e7e4d8] bg-[#fffefa] shadow-[0_12px_35px_-24px_rgba(18,59,50,0.55)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_45px_-24px_rgba(18,59,50,0.38)]">
+    <div class="card cursor-pointer overflow-hidden p-3 md:p-4"
         [routerLink]="['/product-details',cardDetails._id]">
-        <div class="relative overflow-hidden h-[150px] mb-3">
-            <img class="w-full h-full object-contain p-1 mx-auto" [src]='cardDetails.imageCover' alt="product image" />
+        <div class="relative mb-4 h-[190px] overflow-hidden rounded-2xl bg-[#f3f2eb]">
+            <img class="mx-auto h-full w-full object-contain p-4 transition duration-500 group-hover:scale-105" [src]='cardDetails.imageCover' [alt]="cardDetails.title" />
 
             <!-- Hover Overlay -->
             <div
-                class="image-overlay text-white absolute inset-0 bg-gray-600/60 opacity-0 transition-opacity duration-700 flex flex-col items-center justify-center hover:opacity-100">
-                <i class="fa-solid fa-image text-5xl mb-3"></i>
-                <h3 class="text-xl font-semibold mb-2">{{'productDetails.Click' | translate}}</h3>
+                class="image-overlay absolute inset-0 flex flex-col items-center justify-center bg-[#123b32]/75 text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <i class="fa-solid fa-image mb-3 text-4xl"></i>
+                <h3 class="mb-2 text-lg font-semibold">{{'productDetails.Click' | translate}}</h3>
             </div>
         </div>
 
-        <div class="pb-1">
-            <h5 class="text-sm md:text-md font-bold tracking-tight text-gray-900 truncate">{{(cardDetails.title |
+        <div class="pb-2">
+            <h5 class="truncate text-base font-bold tracking-tight text-[#183f34] md:text-lg">{{(cardDetails.title |
                 uppercase).split(' ').slice(0,3).join(' ')}}</h5>
-            <h4 class="text-sm md:text-md font-semibold tracking-tight text-gray-900">{{'wishList.Category' |
+            <h4 class="mt-1 text-xs font-medium tracking-wide text-gray-500">{{'wishList.Category' |
                 translate}}: {{cardDetails.category.name}}</h4>
         </div>
-        <div class="flex items-center mt-1 mb-1.5">
-            <span class="bg-green-100 text-green-800 text-xs font-semibold md:px-2.5 py-0.5 rounded-sm">{{'wishList.Qty'
+        <div class="mb-3 mt-2 flex items-center">
+            <span class="rounded-full bg-[#edf4df] px-2.5 py-1 text-[11px] font-semibold text-[#315d3d]">{{'wishList.Qty'
                 | translate}}: {{cardDetails.quantity}}</span>
-            <span class="text-green-900 text-sm md:text-lg font-bold py-0.5 ms-auto">{{cardDetails.price | currency:'EGP'}}</span>
+            <span class="ms-auto py-0.5 text-base font-extrabold text-[#123b32] md:text-lg">{{cardDetails.price | currency:'EGP'}}</span>
         </div>
 
-        <div class="flex items-center space-x-3">
+        <div class="flex items-center gap-2">
             <button (click)="addProduct(cardDetails._id); $event.stopPropagation(); $event.preventDefault()"
-                class="flex cursor-pointer items-center justify-center flex-1 text-grey-600 hover:text-grey-800 md:font-medium font-small md:text-lg text-xs py-2.5 md:px-4 px-2 rounded-lg hover:bg-gray-200">
-                <i class="fas fa-shopping-cart mr-2"></i>
+                class="flex flex-1 cursor-pointer items-center justify-center rounded-full bg-[#123b32] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#24594a] md:text-sm">
+                <i class="fas fa-shopping-cart me-2"></i>
                 {{'productDetails.AddToCart' | translate}}
             </button>
-            <button (click)="addProductToWishList(cardDetails._id); $event.stopPropagation(); $event.preventDefault()"
-                class="w-11 h-11 cursor-pointer flex items-center justify-center bg-gray-100 hover:bg-gray-200 rounded-lg">
-                <i class="fa-solid fa-heart text-gray-600"></i>
+            <button type="button" aria-label="Add to wishlist" (click)="addProductToWishList(cardDetails._id); $event.stopPropagation(); $event.preventDefault()"
+                class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[#e7e4d8] bg-white text-[#123b32] transition hover:border-[#d99470] hover:bg-[#fcf0e9] hover:text-[#a34c32]">
+                <i class="fa-solid fa-heart"></i>
             </button>
         </div>
     </div>

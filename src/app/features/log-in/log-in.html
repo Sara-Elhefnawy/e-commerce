@@ -1,5 +1,6 @@
-<section class="w-[80%] lg:w-[60%] p-4 mx-auto my-4 bg-grey-400 border-rounded-md shadow border-grey-500">
-    <h2 class="text-center text-3xl mb-8 font-bold">{{'logIn.h2' | translate}}</h2>
+<section class="mx-auto my-10 w-[92%] max-w-2xl rounded-[2rem] border border-[#e7e4d8] bg-[#fffefa] p-6 shadow-[0_18px_55px_-30px_rgba(18,59,50,0.4)] md:p-10">
+    <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#e7efdc] text-xl text-[#315d3d]"><i class="fa-regular fa-user"></i></span>
+    <h2 class="mb-8 mt-4 text-center text-3xl font-extrabold tracking-tight text-[#183f34]">{{'logIn.h2' | translate}}</h2>
 
     <form [formGroup]="logInForm" (ngSubmit)="submitBtn()" class="max-w-md mx-auto my-4">
         <div class="relative z-0 w-full mb-4 group">
@@ -38,7 +39,7 @@
 
         <p class="text-red-700">{{errorMsg}}</p>
         <button
-            class="text-white cursor-pointer bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center">{{'logIn.btn'
+            class="mt-2 w-full cursor-pointer rounded-full bg-[#123b32] px-6 py-3 font-bold text-white transition hover:bg-[#24594a] focus:outline-none focus:ring-4 focus:ring-[#dce9c7] sm:w-auto">{{'logIn.btn'
             | translate}}
             @if(isLoading){
             <i class="fas fa-spinner"></i>
@@ -46,7 +47,7 @@
         </button>
 
         <div>
-            <a class="text-red-700 underline" routerLink="/resetPassword">{{'logIn.forgetPassword' | translate}}</a>
+            <a class="mt-5 inline-block font-semibold text-[#9c4932] underline decoration-[#d99470] underline-offset-4" routerLink="/resetPassword">{{'logIn.forgetPassword' | translate}}</a>
         </div>
     </form>
 </section>

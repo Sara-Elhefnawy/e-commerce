@@ -1,16 +1,16 @@
-<footer class="bg-gray-200 py-6">
-  <div class="w-11/12 mx-auto">
-    <h2 class="m-0 text-2xl">{{'footer.h2' | translate}}</h2>
-    <p class="text-gray-500 text-sm">{{'footer.p' | translate}}</p>
+<footer class="mt-16 border-t border-emerald-900/10 bg-[#123b32] py-10 text-white">
+  <div class="mx-auto w-11/12 max-w-7xl">
+    <h2 class="m-0 text-2xl font-bold tracking-tight text-white">{{'footer.h2' | translate}}</h2>
+    <p class="mt-2 text-sm text-white/65">{{'footer.p' | translate}}</p>
 
     <div class="flex items-center gap-3 text-nowrap">
-      <input type="text" class="w-full border-green-300" placeholder="{{'logIn.email' | translate}}" />
-      <button class="btn-main">{{'footer.share' | translate}}</button>
+      <input type="text" aria-label="Email" class="w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-white placeholder:text-white/50 focus:border-[#d2ef9a] focus:outline-none" placeholder="{{'logIn.email' | translate}}" />
+      <button class="rounded-xl bg-[#d2ef9a] px-5 py-3 font-bold text-emerald-950 transition hover:bg-white">{{'footer.share' | translate}}</button>
     </div>
 
-    <hr />
+    <hr class="my-6 border-white/15" />
 
-    <div class="pay-details md:flex justify-between items-center mt-5">
+    <div class="pay-details mt-5 flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
       <div class="flex items-center gap-2">
         <h3 class="text-sm m-0">{{'footer.partners' | translate}}</h3>
         <img sizes="(max-width: 600px) 300px, 600px" src="./images/amazon-pay.png" width="50px" alt="" />

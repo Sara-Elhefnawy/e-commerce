@@ -1,19 +1,19 @@
-<div class="flex flex-wrap">
-    <div class="w-2/3">
+<div class="mx-auto my-6 grid max-w-7xl grid-cols-1 gap-3 overflow-hidden rounded-[2rem] px-4 md:grid-cols-3">
+    <div class="overflow-hidden rounded-[1.5rem] bg-[#e8eee1] md:col-span-2">
         <owl-carousel-o [options]="customOptions">
             <ng-template carouselSlide>
-                <img class="h-[180px] lg:h-[300px]" src="./images/slider-image-1.jpeg" alt="">
+                <img class="h-[240px] w-full object-cover md:h-[420px]" src="./images/slider-image-1.jpeg" alt="">
             </ng-template>
             <ng-template carouselSlide>
-                <img class="h-[180px] lg:h-[300px]" src="./images/slider-image-2.jpeg" alt="">
+                <img class="h-[240px] w-full object-cover md:h-[420px]" src="./images/slider-image-2.jpeg" alt="">
             </ng-template>
             <ng-template carouselSlide>
-                <img class="h-[180px] lg:h-[300px]" src="./images/slider-image-3.jpeg" alt="">
+                <img class="h-[240px] w-full object-cover md:h-[420px]" src="./images/slider-image-3.jpeg" alt="">
             </ng-template>
         </owl-carousel-o>
     </div>
-    <div class="w-1/3">
-        <img class="h-[90px] lg:h-[150px] w-full" src="./images/banner-4.jpeg" alt="">
-        <img class="h-[90px] lg:h-[150px] w-full" src="./images/grocery-banner-2.jpeg" alt="">
+    <div class="grid grid-cols-2 gap-3 md:grid-cols-1">
+        <img class="h-32 w-full rounded-[1.5rem] object-cover md:h-[204px]" src="./images/banner-4.jpeg" alt="">
+        <img class="h-32 w-full rounded-[1.5rem] object-cover md:h-[204px]" src="./images/grocery-banner-2.jpeg" alt="">
     </div>
 </div>

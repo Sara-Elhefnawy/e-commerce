@@ -1,12 +1,12 @@
 @for (order of myorders; track $index) {
-<div class="order-container mb-8">
+<div class="order-container mb-8 overflow-x-auto rounded-[1.5rem] border border-[#e7e4d8] bg-[#fffefa] p-4 shadow-sm md:p-6">
     <h2
-        class="mb-4 text-3xl font-extrabold leading-none tracking-tight md:text-4xl lg:text-5xl text-center text-green-800">
+        class="mb-6 text-center text-2xl font-extrabold leading-none tracking-tight text-[#183f34] md:text-3xl">
         {{'orderChild.no' | translate}} {{$index + 1}}
     </h2>
 
-    <table class="w-full text-sm text-left rtl:text-right text-gray-500">
-        <thead class="text-xs w-full text-gray-700 uppercase">
+    <table class="w-full text-left text-sm text-gray-600 rtl:text-right">
+        <thead class="w-full bg-[#edf2e8] text-xs uppercase tracking-wide text-[#315d3d]">
             <tr>
                 <th scope="col" class="px-1 text-center py-3 bg-gray-50">{{'orderChild.no' | translate}}</th>
                 <th scope="col" class="px-3 text-center py-3">{{'orderChild.Price' | translate}}</th>
@@ -46,13 +46,12 @@
             }
         </tbody>
         <tfoot>
-            <tr class="font-semibold text-gray-900">
+            <tr class="bg-[#f7f6f0] font-bold text-[#183f34]">
                 <th scope="row" class="px-3 py-3 text-base text-center">{{'orderChild.Total' | translate}}</th>
                 <td class="px-3 text-center py-3 font-bold" colspan="6">{{order.totalOrderPrice | currency}}</td>
             </tr>
         </tfoot>
     </table>
 
-    <hr class="w-48 h-1 mx-auto my-4 bg-gray-700 border-0 rounded-sm md:my-6">
 </div>
 }

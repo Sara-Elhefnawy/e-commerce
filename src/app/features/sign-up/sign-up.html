@@ -1,5 +1,6 @@
-<section class="w-[80%] lg:w-[60%] p-4 mx-auto my-4 bg-grey-400 border-rounded-md shadow border-grey-500">
-    <h1 class="text-center text-4xl mb-10 font-medium">{{'signUp.Register' | translate}}</h1>
+<section class="mx-auto my-10 w-[92%] max-w-2xl rounded-[2rem] border border-[#e7e4d8] bg-[#fffefa] p-6 shadow-[0_18px_55px_-30px_rgba(18,59,50,0.4)] md:p-10">
+    <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#e7efdc] text-xl text-[#315d3d]"><i class="fa-solid fa-user-plus"></i></span>
+    <h1 class="mb-8 mt-4 text-center text-3xl font-extrabold tracking-tight text-[#183f34] md:text-4xl">{{'signUp.Register' | translate}}</h1>
 
     <form [formGroup]="registerForm" (ngSubmit)="submitBtn()" class="max-w-md mx-auto my-4">
         <div class="relative z-0 w-full mb-4 group">
@@ -81,7 +82,7 @@
 
         <p class="text-red-700 pb-6">{{errorMsg}}</p>
         <button type="submit"
-            class="text-white cursor-pointer bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center">
+            class="w-full cursor-pointer rounded-full bg-[#123b32] px-6 py-3 font-bold text-white transition hover:bg-[#24594a] focus:outline-none focus:ring-4 focus:ring-[#dce9c7] sm:w-auto">
             {{'logIn.btn' | translate}}
             @if(isLoading){
             <i class="fas fa-spinner"></i>

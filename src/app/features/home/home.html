@@ -1,8 +1,8 @@
 <app-main-slider></app-main-slider>
 
-<section class="w-[90%] mx-auto">
-    <div class="p-4">
-        <h2 class="pb-3 text-2xl font-bold">{{'home.h2' | translate}}</h2>
+<section class="mx-auto my-10 w-[92%] max-w-7xl">
+    <div class="my-8 rounded-[2rem] border border-[#e7e4d8] bg-[#fffefa] p-5 shadow-[0_16px_50px_-35px_rgba(18,59,50,0.35)] md:p-8">
+        <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-[#183f34] md:text-3xl">{{'home.h2' | translate}}</h2>
 
         <app-category-slider routerLink="/categories" [slideData]="dataListCategory"></app-category-slider>
     </div>

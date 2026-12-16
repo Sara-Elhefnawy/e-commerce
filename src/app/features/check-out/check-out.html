@@ -1,5 +1,6 @@
-<section class="w-[80%] lg:w-[60%] p-4 mx-auto my-4 bg-grey-400 border-rounded-md shadow border-grey-500">
-    <h2 class="text-center text-4xl mb-10 font-medium">{{'checkout.h2' | translate}}</h2>
+<section class="mx-auto my-10 w-[92%] max-w-3xl rounded-[2rem] border border-[#e7e4d8] bg-[#fffefa] p-6 shadow-[0_18px_55px_-30px_rgba(18,59,50,0.4)] md:p-10">
+    <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#e7efdc] text-xl text-[#315d3d]"><i class="fa-solid fa-location-dot"></i></span>
+    <h2 class="mb-8 mt-4 text-center text-3xl font-extrabold tracking-tight text-[#183f34] md:text-4xl">{{'checkout.h2' | translate}}</h2>
 
     <form [formGroup]="checkOutForm" (ngSubmit)="submitBtn()" class="max-w-md mx-auto my-4">
         <div class="relative z-0 w-full mb-5 group">
